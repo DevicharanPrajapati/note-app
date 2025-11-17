@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="theme-color" content="#ff4f4f" />
+
+    <link rel="stylesheet" href="style.css" />
+    <title>My Note App</title>
+  </head>
+
+  <body>
+    <div id="main">
+      <!-- Header -->
+      <header>
+        <nav>
+          <div class="logo"></div>
+          <ul>
+            <li class="add-notes-btn">Add Notes</li>
+            <li class="my-notes-btn">My Notes</li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- Add Notes Section -->
+      <div class="add-note" id="add-section">
+        <div class="inp-box">
+          <label>Topic Name</label>
+          <input type="text" class="topic" />
+        </div>
+
+        <div class="inp-box">
+          <label>Topic Concept</label>
+          <input type="text" class="concept" />
+        </div>
+
+        <div class="inp-box">
+          <label>Topic Questions</label>
+          <input type="text" class="question" />
+        </div>
+
+        <div class="inp-box">
+          <label>Topic Answer</label>
+          <input type="text" class="answer" />
+        </div>
+
+        <div class="inp-box">
+          <label>Memorable Points</label>
+          <input type="text" class="points" />
+        </div>
+
+        <div class="inp-box btn-box">
+          <input type="submit" class="submit-btn" value="Add" />
+        </div>
+      </div>
+
+      <!-- Display Notes Section -->
+      <div id="display-box"></div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker
+          .register("service-worker.js")
+          .then(() => console.log("Service Worker Registered"));
+      }
+    </script>
+  </body>
+</html>
