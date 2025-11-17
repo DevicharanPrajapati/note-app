@@ -1,0 +1,190 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: #f5f6fa;
+}
+
+/* Container */
+#main {
+    max-width: 550px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background: #ff4f4f;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.15);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    background: white;
+    border-radius: 50%;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 18px;
+}
+
+nav li {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+nav li:hover {
+    opacity: 0.7;
+}
+
+
+/* Add Note Section */
+.add-note {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 3px 12px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.inp-box {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.inp-box label {
+    margin-bottom: 6px;
+    color: #ff4f4f;
+    font-weight: bold;
+}
+
+.inp-box input[type="text"] {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.inp-box input[type="text"]:focus {
+    border-color: #ff4f4f;
+    box-shadow: 0px 0px 5px rgba(255,79,79,0.5);
+}
+
+/* Submit Button */
+.submit-btn {
+    background: #ff4f4f;
+    color: white;
+    border: none;
+    padding: 14px;
+    width: 100%;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.submit-btn:hover {
+    opacity: 0.85;
+}
+
+/* Note Card UI */
+.note-card {
+    background: #ffffff;
+    padding: 18px;
+    margin: 12px 0;
+    border-radius: 14px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-left: 5px solid #ff4f4f;
+}
+
+.note-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 6px 20px rgba(0,0,0,0.16);
+}
+
+.note-card h3 {
+    font-size: 20px;
+    color: #ff4f4f;
+    margin-bottom: 8px;
+}
+
+.note-card h4 {
+    font-size: 16px;
+    margin-top: 12px;
+    color: #444;
+}
+
+.note-card p {
+    font-size: 15px;
+    color: #555;
+    line-height: 1.4;
+}
+
+/* Buttons inside card */
+.note-card button {
+    padding: 8px 14px;
+    font-size: 14px;
+    font-weight: bold;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 12px;
+    margin-right: 10px;
+    transition: 0.2s;
+}
+
+/* Edit button - blue */
+.note-card button:first-of-type {
+    background: #007bff;
+}
+
+/* Delete button - red */
+.note-card button:last-of-type {
+    background: #ff4f4f;
+}
+
+.note-card button:hover {
+    opacity: 0.85;
+}
+
+
+/* Responsive */
+@media (max-width: 480px) {
+    #main {
+        padding: 10px;
+    }
+
+    .note-card {
+        padding: 14px;
+    }
+
+    .submit-btn {
+        font-size: 15px;
+    }
+}
