@@ -1,6 +1,7 @@
 {
   "name": "My Note App",
   "short_name": "Notes",
+  "description": "A simple note taking app built by Devicharan Prajapati using HTML, CSS and JavaScript.",
   "start_url": "index.html",
   "display": "standalone",
   "background_color": "#ffffff",
